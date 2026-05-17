@@ -1,0 +1,4 @@
+PacienteID,NombrePaciente,StudyInstanceUID,DescripcionEstudio,FechaEstudio,Modalidad,Filas,Columnas,IntensidadPromedio
+1CT1,CompressedSamples^CT1,1.3.6.1.4.1.5962.1.2.1.20040119072730.12322,e+1,20040119,CT,128,128,904.9261474609375
+No disponible,No disponible,1.3.6.1.4.35045.178713654550621507378357964392981662901,No disponible,20110617,No disponible,400,400,Sin imagen
+4MR1,CompressedSamples^MR1,1.3.6.1.4.1.5962.1.2.4.20040826185059.5457,No disponible,20040826,MR,64,64,518.88134765625
